@@ -82,6 +82,10 @@ header {
       z-index: 1000;
     }
 
+    &-lists.active {
+      transform: translateX(0);
+    }
+
     &-actions {
       position: fixed;
       bottom: 0;
